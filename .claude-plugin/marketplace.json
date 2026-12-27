@@ -1,0 +1,13 @@
+{
+  "name": "fta98-marketplace",
+  "owner": {
+    "name": "Fta98"
+  },
+  "plugins": [
+    {
+      "name": "fta98-claude-plugin",
+      "source": "./",
+      "description": "個人用のClaude Codeプラグイン"
+    }
+  ]
+}
